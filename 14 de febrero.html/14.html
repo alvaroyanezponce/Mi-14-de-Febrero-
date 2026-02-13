@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para el amor de mi vida ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{ margin:0; padding:0; box-sizing:border-box; }
+body{
+  height:100vh;
+  overflow:hidden;
+  background: linear-gradient(135deg,#ffb6e6,#ff66b3,#ff1493);
+  font-family:'Playfair Display', serif;
+  color:white;
+}
+
+/* Pantallas */
+.pantalla{
+  position:absolute;
+  width:100%;
+  height:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+  padding:40px;
+  opacity:0;
+  transform:translateX(100px);
+  transition:all 0.8s ease;
+  pointer-events:none;
+}
+.activa{
+  opacity:1;
+  transform:translateX(0);
+  pointer-events:auto;
+}
+
+/* Card transparente con blur */
+.card{
+  background: rgba(255,255,255,0.1); /* Muy transparente */
+  backdrop-filter: blur(18px);
+  padding:60px;
+  border-radius:35px;
+  max-width:900px;
+  box-shadow:0 25px 60px rgba(0,0,0,0.3);
+  color:white;
+}
+
+h1{
+  font-family:'Dancing Script', cursive;
+  font-size:3.5em;
+  margin-bottom:25px;
+}
+
+.texto{
+  font-size:1.2em;
+  line-height:1.9em;
+  margin-bottom:30px;
+}
+
+img{
+  width:260px;
+  border-radius:25px;
+  margin-top:20px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.4);
+}
+
+button{
+  margin-top:30px;
+  padding:12px 40px;
+  border:none;
+  border-radius:30px;
+  background:white;
+  color:#ff1493;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+button:hover{
+  transform:scale(1.1);
+}
+
+/* Corazón animado final */
+@keyframes latido{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.3);}
+}
+@keyframes entradaLatido{
+  0% {transform:translateY(100px) scale(0);opacity:0;}
+  60% {transform:translateY(-20px) scale(1.2);opacity:1;}
+  100% {transform:translateY(0) scale(1);}
+}
+</style>
+</head>
+<body>
+
+<!-- Pantalla 0 -->
+<div class="pantalla activa" id="pantalla0">
+  <div class="card">
+    <h1>Para el amor de mi vida ❤️</h1>
+    <button onclick="cambiar(1)">Comenzar 💕</button>
+  </div>
+</div>
+
+<!-- Pantalla 1 -->
+<div class="pantalla" id="pantalla1">
+  <div class="card">
+    <h1>Mi 14 de Febrero 💖</h1>
+    <div class="texto">
+      Amor en este día tan especial, te quiero desde que seas mi 14 de febrero mi mundo, mi todo eres una chica que amo con todo mi corazón y que siempre serás muy especial para mi en mi corazón y quiero que lo tengas siempre presente, otro año más cumpliendo un camino contigo siempre apoyándonos y queriendonos como siempre te amo mucho por eso❤
+    </div>
+    <img src="foto1.jpg" alt="Foto 1">
+    <button onclick="cambiar(2)">Siguiente 💞</button>
+  </div>
+</div>
+
+<!-- Pantalla 2 -->
+<div class="pantalla" id="pantalla2">
+  <div class="card">
+    <h1>Siempre para mí 💗</h1>
+    <div class="texto">
+      Sin duda eres la chica que siempre está para mi, me apoya en los momentos buenos y malos, no hay dia que no me vea sin ti, sin querer escribirte, hablarte tenerte presente, te juro que cada que me llamas es mi parte favorita porque me encanta escuchar tu voz, tu risa, riendote con chistes sonsos mios xd, te amo y valoro eso de ti.
+    </div>
+    <img src="foto2.jpg" alt="Foto 2">
+    <button onclick="cambiar(3)">Siguiente 💌</button>
+  </div>
+</div>
+
+<!-- Pantalla 3 -->
+<div class="pantalla" id="pantalla3">
+  <div class="card">
+    <h1>Nuestras primeras historias ✨</h1>
+    <div class="texto">
+      Pasando a más historias juntas, mis momentos favoritos ya lo sabes es estar contigo, con tu compañia, aun recuerdo nuestras primeras salidas en el parque, y es más nuestra primera salida fue en ese parque, donde nos compramos nuestro four y nos pusimos a hablar de todo, a conocernos, cada salida nueva era un avance en nuestra relación tan bonita que hemos creado.
+    </div>
+    <img src="foto3.jpg" alt="Foto 3">
+    <button onclick="cambiar(4)">Siguiente 💖</button>
+  </div>
+</div>
+
+<!-- Pantalla 4 -->
+<div class="pantalla" id="pantalla4">
+  <div class="card">
+    <h1>Me enamoro más 💕</h1>
+    <div class="texto">
+      Cada mes que pasa me voy enamorando más de ti así como la primera vez que sentía atracción hacia ti, cada día es uno que digo "gracias por tenerte en mi vida y ser la chica perfecta para mi" sin duda alguna no sabes lo feliz que soy contigo te amo con todo mi corazón.
+    </div>
+    <img src="foto4.jpg" alt="Foto 4">
+    <button onclick="cambiar(5)">Siguiente 💞</button>
+  </div>
+</div>
+
+<!-- Pantalla 5 -->
+<div class="pantalla" id="pantalla5">
+  <div class="card">
+    <h1>Aún en distancia ❤️</h1>
+    <div class="texto">
+      Este 14 de febrero si bien no nos podremos ver, quiero que sepas que aun en distancia el amor que siento por ti no se compara con nadie, quiero que sepas que y ya lo debes saber cada pensamiento que tengo es sobre ti, de lo bella que eres y lo feliz que me haces día a día, te juro que no hay momento en que me arrepienta de estar contigo.
+    </div>
+    <img src="foto5.jpg" alt="Foto 5">
+    <button onclick="cambiar(6)">Siguiente 💌</button>
+  </div>
+</div>
+
+<!-- Pantalla 6 -->
+<div class="pantalla" id="pantalla6">
+  <div class="card">
+    <h1>Un futuro contigo 💍</h1>
+    <div class="texto">
+      Para no hacerte tan largo, te digo que de verdad quiero un mundo contigo, quiero un futuro contigo, construir una vida juntos, aunque nos separe la distancia, sabes que te amo mucho mucho mutito, eres una mujer muy hermosa que valoro y admiro mucho, como bien siempre decimos, el tiempo juntos se pasa volandooo, literalmente, 3-5 horas se pasan volando y quisiera tenerte siempre cerca, que pasemos de un "cuando nos vemos" a "que falta en la casa mi amor" nuestra ganas de casarnos, se que somos jovenes y aun así hablamos de eso, pero cuando de verdad amas a alguien lo das todo por esa persona y te prometo que me voy a esforzar por darte lo mejor para ti porque te lo mereces, mereces todo en el mundo mi vida hermosa.
+    </div>
+    <img src="foto6.jpg" alt="Foto 6">
+    <button onclick="cambiar(7)">Siguiente 💖</button>
+  </div>
+</div>
+
+<!-- Pantalla 7 -->
+<div class="pantalla" id="pantalla7">
+  <div class="card">
+    <h1>Casi 2 años 💞</h1>
+    <div class="texto">
+      Para terminar decirte que estamos cerca de los 2 años!! gracias mi vida por existir por ser parte de mi vida y permitirme ser tu pareja, de verdad no sabes lo agradecido que estoy contigo, te amo mi vida hermosa, te amo con todo mi corazón, te amo ahora y para siempre, a por más momentos e historias juntos que se serán cada una mejor que la otra, porque contigo no hay tiempo perdido, solo los mejores momentos de mi vida, te amo💕
+    </div>
+    <img src="foto7.jpg" alt="Foto 7">
+    <button onclick="cambiar(8)">Final 💗</button>
+  </div>
+</div>
+
+<!-- Pantalla 8 Final -->
+<div class="pantalla" id="pantalla8">
+  <div class="card">
+    <div style="font-size:6em; color:#ff66b3; animation:entradaLatido 1.5s ease forwards, latido 1s 1.5s infinite;">❤️</div>
+    <div class="texto" style="margin-top:20px; font-size:1.2em;">
+      TE AMO, GRACIAS POR SER PARTE DE MI VIDA Y COMPARTIRLA CONMIGO
+    </div>
+    <button onclick="cambiar(0)" style="margin-top:20px;">Volver al inicio 💗</button>
+  </div>
+</div>
+
+<script>
+function cambiar(num){
+  document.querySelectorAll(".pantalla").forEach(p=>{
+    p.classList.remove("activa");
+  });
+  document.getElementById("pantalla"+num).classList.add("activa");
+}
+</script>
+
+</body>
+</html>
